@@ -60,7 +60,7 @@ React, FastAPI, Django, Node.js, Express, Vite, TailwindCSS
 <br />
 
 **Tools & Platforms**  
-AWS (CloudFront, S3), Azure, Vercel, Render, Docker, Postman, Git, GitHub, VS Code
+AWS (CloudFront, S3), Azure, Vercel, Render, Docker, Postman, Figma, Git, GitHub, VS Code
 
 <p align="left">
   <a href="https://skillicons.dev">
